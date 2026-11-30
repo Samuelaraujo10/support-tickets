@@ -1,0 +1,13 @@
+{
+  "name": "support-tickets",
+  "version": "1.0.0",
+  "description": "API para gerenciamento de tickets de suporte",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": [],
+  "author": "Samuel Araujo",
+  "license": "ISC"
+}
